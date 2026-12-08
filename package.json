@@ -1,0 +1,20 @@
+{
+  "name": "app-satu-halaman",
+  "version": "1.0.0",
+  "description": "Aplikasi web Express dengan EJS dalam satu halaman",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "express",
+    "ejs",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}
